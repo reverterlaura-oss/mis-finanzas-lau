@@ -1,0 +1,16 @@
+{
+  "name": "Mis Finanzas",
+  "short_name": "Finanzas",
+  "description": "Seguimiento personal de gastos e ingresos",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF4EA",
+  "theme_color": "#E07B39",
+  "icons": [
+    {
+      "src": "https://fav.farm/💸",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
